@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Power Plus official Facebook feed - stay updated with our latest posts.">
+  <title>Power Plus Facebook Feed</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f6f9;
+    }
+    header {
+      background: #004aad;
+      color: white;
+      text-align: center;
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+    }
+    header img {
+      height: 60px;
+      border-radius: 50%;
+      background: white;
+      padding: 5px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+    }
+    .feed-container {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #004aad;
+      color: white;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="cropped_circle_image.png" alt="Power Plus Logo">
+    <h1>Power Plus Facebook Posts</h1>
+  </header>
+
+  <div class="feed-container">
+    <!-- SociableKIT Widget Embed -->
+    <div class='sk-ww-facebook-page-posts' data-embed-id='25593160'></div>
+    <script src='https://widgets.sociablekit.com/facebook-page-posts/widget.js' defer></script>
+  </div>
+
+  <footer>
+    &copy; 2025 Power Plus. All Rights Reserved.
+  </footer>
+</body>
+</html>
